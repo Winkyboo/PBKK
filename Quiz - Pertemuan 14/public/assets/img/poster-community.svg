@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" fill="none">
+  <defs>
+    <filter id="wc4" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022 0.048" numOctaves="3" seed="45" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="17" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <linearGradient id="bg4" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F9FD"/>
+      <stop offset="100%" stop-color="#E5EFFB"/>
+    </linearGradient>
+    <linearGradient id="wash4" x1="100" y1="50" x2="690" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#339AF0" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1864AB" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg4)"/>
+  <g filter="url(#wc4)">
+    <path d="M88 106 C214 42, 542 46, 686 108 C754 138, 742 322, 686 404 C612 480, 208 474, 108 408 C46 368, 36 144, 88 106 Z" fill="url(#wash4)"/>
+  </g>
+  <!-- Blue Box homage: Gymnasium court, basketball & shuttlecock pencil sketch -->
+  <g stroke="#0D3666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62">
+    <!-- Court perspective lines -->
+    <line x1="130" y1="406" x2="670" y2="406" stroke-width="2.2"/>
+    <line x1="210" y1="336" x2="590" y2="336" stroke-width="1.4" opacity="0.6"/>
+    <line x1="210" y1="336" x2="150" y2="406" stroke-width="1.4" opacity="0.6"/>
+    <line x1="590" y1="336" x2="650" y2="406" stroke-width="1.4" opacity="0.6"/>
+    <!-- Sketched basketball -->
+    <circle cx="322" cy="222" r="76" fill="#FFFFFF" fill-opacity="0.14"/>
+    <path d="M248 222 C288 214, 356 214, 396 222"/>
+    <path d="M322 146 C312 188, 312 256, 322 298"/>
+    <path d="M270 166 C296 196, 296 248, 270 278"/>
+    <path d="M374 166 C348 196, 348 248, 374 278"/>
+    <!-- Sketched badminton racket crossing below -->
+    <g transform="translate(490 250) rotate(-32)">
+      <ellipse cx="42" cy="0" rx="52" ry="64" fill="#FFFFFF" fill-opacity="0.12"/>
+      <line x1="12" y1="-56" x2="12" y2="56" stroke-width="1" opacity="0.5"/>
+      <line x1="42" y1="-64" x2="42" y2="64" stroke-width="1" opacity="0.5"/>
+      <line x1="72" y1="-56" x2="72" y2="56" stroke-width="1" opacity="0.5"/>
+      <line x1="-10" y1="0" x2="94" y2="0" stroke-width="1" opacity="0.5"/>
+      <line x1="-2" y1="-30" x2="86" y2="-30" stroke-width="1" opacity="0.5"/>
+      <line x1="-2" y1="30" x2="86" y2="30" stroke-width="1" opacity="0.5"/>
+      <line x1="-10" y1="0" x2="-154" y2="0" stroke-width="3.2"/>
+      <rect x="-196" y="-7" width="44" height="14" rx="5" fill="#FFFFFF" fill-opacity="0.25"/>
+    </g>
+  </g>
+</svg>

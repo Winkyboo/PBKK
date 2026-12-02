@@ -1,0 +1,5 @@
+IF DB_ID(N'TiketinDB') IS NULL
+BEGIN
+    CREATE DATABASE [TiketinDB];
+END;
+GO

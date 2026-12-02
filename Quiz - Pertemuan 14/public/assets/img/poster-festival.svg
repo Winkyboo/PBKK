@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" fill="none">
+  <defs>
+    <filter id="wc3" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.055" numOctaves="3" seed="31" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7FAFE"/>
+      <stop offset="100%" stop-color="#EAF3FD"/>
+    </linearGradient>
+    <linearGradient id="wash3" x1="90" y1="60" x2="710" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#53B4FF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#228BE6" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg3)"/>
+  <g filter="url(#wc3)">
+    <path d="M84 114 C202 44, 536 42, 696 102 C748 122, 742 308, 694 398 C628 476, 212 468, 114 404 C48 362, 34 156, 84 114 Z" fill="url(#wash3)"/>
+  </g>
+  <!-- Festival Pavilions, Pennants & Clouds -->
+  <g stroke="#0D3B6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.62">
+    <!-- Bunting pennants -->
+    <path d="M126 146 Q400 202 674 146" stroke-width="1.6"/>
+    <polygon points="186,158 214,163 196,196" fill="#FFFFFF" fill-opacity="0.5"/>
+    <polygon points="266,170 294,173 278,208" fill="#FFFFFF" fill-opacity="0.35"/>
+    <polygon points="354,178 384,178 369,214" fill="#FFFFFF" fill-opacity="0.55"/>
+    <polygon points="444,176 474,174 460,210" fill="#FFFFFF" fill-opacity="0.4"/>
+    <polygon points="532,168 560,164 548,200" fill="#FFFFFF" fill-opacity="0.55"/>
+    <polygon points="604,158 630,152 622,188" fill="#FFFFFF" fill-opacity="0.4"/>
+    <!-- Exhibition booths -->
+    <path d="M180 398 L180 282 L292 282 L292 398" fill="#FFFFFF" fill-opacity="0.16"/>
+    <path d="M168 282 L236 238 L304 282 Z" fill="#FFFFFF" fill-opacity="0.3"/>
+    <path d="M332 398 L332 266 L468 266 L468 398" fill="#FFFFFF" fill-opacity="0.22"/>
+    <path d="M318 266 L400 214 L482 266 Z" fill="#FFFFFF" fill-opacity="0.36"/>
+    <path d="M508 398 L508 282 L620 282 L620 398" fill="#FFFFFF" fill-opacity="0.16"/>
+    <path d="M496 282 L564 238 L632 282 Z" fill="#FFFFFF" fill-opacity="0.3"/>
+    <line x1="120" y1="398" x2="680" y2="398" stroke-width="2.2"/>
+  </g>
+</svg>
