@@ -2,8 +2,8 @@
 
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-4.7.6-dd4814)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777bb4)
-![Database](https://img.shields.io/badge/Database-SQL%20Server-167CE0)
-![UI](https://img.shields.io/badge/UI-Bootstrap%205%20%7C%20Blue%20Box-2A9DF4)
+![Database](https://img.shields.io/badge/Database-SQL_Server-167ce0)
+![UI](https://img.shields.io/badge/UI-Bootstrap_5-2a9df4)
 
 | Nama | NRP | Mata Kuliah | Kelas |
 |---|---|---|---|
