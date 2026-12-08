@@ -1,9 +1,9 @@
 # Quiz Pertemuan 14 PBKK: TIKETIN — Online Ticket Booking & Management System
 
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-4.7.6-dd4814)
-![PHP](https://img.shields.io/badge/PHP-8.2%2B-777bb4)
-![Database](https://img.shields.io/badge/Database-SQL_Server-167ce0)
-![UI](https://img.shields.io/badge/UI-Bootstrap_5-2a9df4)
+![CodeIgniter](documentation/badges/codeigniter.svg)
+![PHP](documentation/badges/php.svg)
+![Database](documentation/badges/database.svg)
+![UI](documentation/badges/ui.svg)
 
 | Nama | NRP | Mata Kuliah | Kelas |
 |---|---|---|---|
