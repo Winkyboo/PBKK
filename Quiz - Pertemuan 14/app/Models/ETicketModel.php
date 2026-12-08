@@ -15,7 +15,7 @@ class ETicketModel extends Model
 
     public function getByCustomer(int $userId): array
     {
-        return $this->select('e_tickets.*, booking_items.unit_price, ticket_categories.ticket_name, bookings.booking_code, bookings.status AS booking_status, events.event_name, events.slug, events.event_date, events.start_time, events.end_time, events.venue, events.address')
+        return $this->select('e_tickets.*, booking_items.unit_price, ticket_categories.ticket_name, bookings.booking_code, bookings.status AS booking_status, events.event_name, events.slug, events.poster, events.event_date, events.start_time, events.end_time, events.venue, events.address')
             ->join('booking_items', 'booking_items.id = e_tickets.booking_item_id')
             ->join('ticket_categories', 'ticket_categories.id = booking_items.ticket_category_id')
             ->join('bookings', 'bookings.id = booking_items.booking_id')

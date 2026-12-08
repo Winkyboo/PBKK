@@ -21,7 +21,7 @@
                             <span class="tk-badge badge-tone-accent"><?= esc($event['category_name']) ?></span>
                             <span style="font-size: 13px; color: var(--ink-muted);">Penyelenggara: <?= esc($event['organizer_name']) ?></span>
                         </div>
-                        <h1 style="font-size: 30px; line-height: 1.2; margin-bottom: 16px;"><?= esc($event['event_name']) ?></h1>
+                        <h1 class="font-display" style="font-size: 40px; line-height: 1.08; margin-bottom: 16px;"><?= esc($event['event_name']) ?></h1>
                         <p style="font-size: 15px; color: var(--ink-secondary); line-height: 1.65; margin: 0;">
                             <?= nl2br(esc($event['description'])) ?>
                         </p>

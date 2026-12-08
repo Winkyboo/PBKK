@@ -132,12 +132,12 @@
             datasets: [{
                 label: 'Pendapatan (Rp)',
                 data: <?= json_encode($metrics['chart_revenues']) ?>,
-                borderColor: '#146bc7',
-                backgroundColor: 'rgba(34, 139, 230, 0.10)',
-                borderWidth: 2,
-                pointRadius: 3,
-                pointHoverRadius: 5,
-                pointBackgroundColor: '#146bc7',
+                borderColor: '#167ce0',
+                backgroundColor: 'rgba(42, 157, 244, 0.12)',
+                borderWidth: 2.2,
+                pointRadius: 3.5,
+                pointHoverRadius: 5.5,
+                pointBackgroundColor: '#167ce0',
                 tension: 0.32,
                 fill: true
             }]

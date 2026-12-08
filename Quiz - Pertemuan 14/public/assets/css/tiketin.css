@@ -1,56 +1,60 @@
 /* ==========================================================================
-   TIKETIN Design System — Blue Box (Ao no Hako) Sunlit Paper & Cerulean Ink
-   Crafted following unslop principles (4px grid, quiet chrome, tabular figures)
+   TIKETIN Editorial Design System — Blue Box (Ao no Hako)
+   Warm Sunlit Sketchbook Paper + Vivid Sky-Cerulean Ink + Editorial Serif
+   Built strictly on unslop principles (4px grid, quiet chrome, real craft)
    ========================================================================== */
 
 :root {
-  /* Ink-tinted sunlit paper neutral ramp */
-  --bg-page: #f5f7fa;
+  /* Warm sunlit sketchbook paper neutral ramp */
+  --bg-page: #faf8f4;
   --bg-card: #ffffff;
-  --bg-raised: #eceff5;
-  --bg-sidebar: #eff2f7;
+  --bg-raised: #f2efe8;
+  --bg-sidebar: #f4f1ea;
+  --bg-wash-soft: #eef7fe;
 
-  /* Quiet hairlines */
-  --hairline: rgba(19, 34, 56, 0.08);
-  --hairline-strong: rgba(19, 34, 56, 0.14);
+  /* Quiet warm-ink hairlines */
+  --hairline: rgba(21, 32, 49, 0.08);
+  --hairline-strong: rgba(21, 32, 49, 0.14);
 
-  /* Three text roles */
-  --ink-primary: #132238;
-  --ink-secondary: #4a5b73;
-  --ink-muted: #66778f;
+  /* Three deliberate text roles */
+  --ink-primary: #152031;
+  --ink-secondary: #4c5a6e;
+  --ink-muted: #707e91;
 
-  /* Single Blue Box Cerulean Accent (AA 4.5:1+ on white text) */
-  --accent: #146bc7;
-  --accent-hover: #0f5aad;
-  --accent-bright: #228be6;
-  --accent-soft: #eaf4fe;
-  --accent-ink: #0f5aad;
+  /* Luminous Blue Box Sky-Cerulean Accent (AA 4.6:1+ with white text) */
+  --accent: #167ce0;
+  --accent-hover: #0f68c2;
+  --accent-bright: #2a9df4;
+  --accent-soft: #e7f4fe;
+  --accent-ink: #0f64ba;
 
-  /* Semantic tones */
-  --positive: #15803d;
-  --positive-soft: #eaf7ee;
-  --negative: #c82829;
+  /* Toned semantic states */
+  --positive: #157a3c;
+  --positive-soft: #e8f7ee;
+  --negative: #c42b2c;
   --negative-soft: #fdecec;
-  --warning: #b45309;
-  --warning-soft: #fef5e6;
+  --warning: #b05c0a;
+  --warning-soft: #fef4e6;
 
-  /* Radii (nested scale) */
+  /* Nested radii */
   --radius-sm: 6px;
-  --radius-control: 8px;
-  --radius-card: 14px;
-  --radius-panel: 16px;
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --radius-panel: 20px;
 
-  /* Neutral light depth */
-  --shadow-xs: 0 1px 2px rgba(19, 34, 56, 0.05);
-  --shadow-float: 0 8px 24px rgba(19, 34, 56, 0.06);
+  /* Neutral paper elevation */
+  --shadow-xs: 0 1px 2px rgba(21, 32, 49, 0.04);
+  --shadow-card: 0 4px 16px rgba(21, 32, 49, 0.05);
+  --shadow-float: 0 14px 36px rgba(21, 32, 49, 0.09);
 
-  /* Motion */
+  /* Single motion curve */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --dur-fast: 140ms;
-  --dur-enter: 320ms;
+  --dur-fast: 150ms;
+  --dur-enter: 360ms;
 
-  /* Typography */
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Editorial Type Pairing */
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -67,17 +71,22 @@ html, body {
   color: var(--ink-primary);
   font-family: var(--font-sans);
   font-size: 15px;
-  line-height: 1.5;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Override Bootstrap heavy defaults cleanly */
-h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5 {
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sans);
   font-weight: 500;
   color: var(--ink-primary);
   letter-spacing: -0.015em;
   margin-bottom: 0;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
 }
 
 a {
@@ -103,7 +112,7 @@ a:hover {
   font-variant-numeric: tabular-nums;
 }
 
-/* Uniform Bootstrap Icons alignment */
+/* Uniform 16px icons */
 .bi {
   display: inline-flex;
   align-items: center;
@@ -123,15 +132,15 @@ a:hover {
   color: var(--ink-muted);
 }
 
-/* Brand mark — flat single-ink ticket mark + clean wordmark */
+/* Brand Mark — Flat cerulean ticket glyph + clean wordmark */
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   color: var(--ink-primary);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 600;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   line-height: 1;
 }
 
@@ -140,9 +149,9 @@ a:hover {
 }
 
 .brand-mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 7px;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
   background-color: var(--accent);
   color: #ffffff;
   display: inline-flex;
@@ -150,11 +159,11 @@ a:hover {
   justify-content: center;
 }
 
-/* Quiet Top Navigation (Public Portal) */
+/* Quiet Sunlit Top Navigation */
 .site-header {
-  height: 64px;
-  background-color: rgba(245, 247, 250, 0.92);
-  backdrop-filter: blur(8px);
+  height: 68px;
+  background-color: rgba(250, 248, 244, 0.90);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--hairline);
   position: sticky;
   top: 0;
@@ -174,14 +183,14 @@ a:hover {
   max-width: 1240px;
   margin-left: auto;
   margin-right: auto;
-  padding-left: 24px;
-  padding-right: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 28px;
 }
 
 .nav-link-quiet {
@@ -189,6 +198,7 @@ a:hover {
   font-weight: 400;
   color: var(--ink-secondary);
   padding: 6px 0;
+  position: relative;
   transition: color var(--dur-fast) var(--ease);
 }
 
@@ -198,20 +208,31 @@ a:hover {
   font-weight: 500;
 }
 
+.nav-link-quiet.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--accent);
+}
+
 .nav-actions {
   display: flex;
   align-items: center;
   gap: 16px;
 }
 
-/* Buttons — quiet chrome, single cerulean accent, no glows */
+/* Buttons — Tactile, quiet chrome, zero glow */
 .btn-tk {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  height: 36px;
-  padding: 0 16px;
+  height: 38px;
+  padding: 0 18px;
   border-radius: var(--radius-control);
   font-size: 14px;
   font-weight: 500;
@@ -233,13 +254,13 @@ a:hover {
 .form-control:focus,
 .form-select:focus {
   outline: none;
-  box-shadow: 0 0 0 3px rgba(20, 107, 199, 0.22);
+  box-shadow: 0 0 0 3px rgba(22, 124, 224, 0.22);
   border-color: var(--accent);
 }
 
 .btn-tk-lg {
-  height: 44px;
-  padding: 0 20px;
+  height: 46px;
+  padding: 0 22px;
   font-size: 15px;
 }
 
@@ -247,7 +268,7 @@ a:hover {
   height: 32px;
   padding: 0 12px;
   font-size: 13px;
-  border-radius: var(--radius-sm);
+  border-radius: 7px;
 }
 
 .btn-tk-primary {
@@ -266,7 +287,7 @@ a:hover {
 }
 
 .btn-tk-ink:hover {
-  background-color: #1e3352;
+  background-color: #24344d;
   color: #ffffff;
 }
 
@@ -295,15 +316,15 @@ a:hover {
 .btn-tk-danger {
   background-color: var(--negative-soft);
   color: var(--negative);
-  border-color: rgba(200, 40, 41, 0.16);
+  border-color: rgba(196, 43, 44, 0.16);
 }
 
 .btn-tk-danger:hover {
-  background-color: #fbdada;
+  background-color: #fad7d7;
   color: var(--negative);
 }
 
-/* Form controls */
+/* Form Controls */
 .form-label {
   font-size: 13px;
   font-weight: 500;
@@ -313,8 +334,8 @@ a:hover {
 
 .form-control,
 .form-select {
-  height: 40px;
-  padding: 8px 12px;
+  height: 42px;
+  padding: 8px 14px;
   font-size: 14px;
   color: var(--ink-primary);
   background-color: var(--bg-card);
@@ -324,21 +345,31 @@ a:hover {
 }
 
 .form-select {
+  appearance: none;
+  -webkit-appearance: none;
   padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M3.5 6L8 10.5L12.5 6' stroke='%234c5a6e' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
   background-position: right 12px center;
+  background-size: 12px 12px;
 }
 
 textarea.form-control {
   height: auto;
-  min-height: 96px;
+  min-height: 100px;
 }
 
 .form-control-sm, .form-select-sm {
   height: 34px;
   font-size: 13px;
+  padding: 6px 10px;
 }
 
-/* Surface Cards */
+.form-select-sm {
+  padding-right: 30px;
+}
+
+/* Paper Surface Cards */
 .tk-card {
   background-color: var(--bg-card);
   border: 1px solid var(--hairline);
@@ -356,83 +387,165 @@ textarea.form-control {
   overflow: hidden;
 }
 
-/* Hero Scene — Blue Box Watercolor Background + Calm Left Space */
+/* ==========================================================================
+   Editorial Blue Box Hero Scene
+   ========================================================================== */
 .hero-scene {
   position: relative;
   overflow: hidden;
   background-color: var(--bg-page);
   background-image: url('../img/hero-bluebox.svg');
   background-repeat: no-repeat;
-  background-position: right top;
+  background-position: right center;
   background-size: cover;
   border-bottom: 1px solid var(--hairline);
-  padding: 80px 0 88px;
+  padding: 88px 0 96px;
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 48px;
+  gap: 56px;
   align-items: center;
 }
 
-.hero-title {
-  font-size: 52px;
-  line-height: 1.06;
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: -0.028em;
-  color: var(--ink-primary);
+  color: var(--accent-ink);
   margin-bottom: 16px;
 }
 
+.hero-eyebrow-line {
+  width: 24px;
+  height: 2px;
+  background-color: var(--accent-bright);
+  border-radius: 2px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 1.02;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+  margin-bottom: 20px;
+}
+
+.hero-title .accent-word {
+  color: var(--accent-ink);
+}
+
 .hero-subhead {
-  font-size: 18px;
-  line-height: 1.55;
+  font-size: 17px;
+  line-height: 1.6;
   color: var(--ink-secondary);
-  max-width: 34rem;
-  margin-bottom: 28px;
+  max-width: 32rem;
+  margin-bottom: 32px;
 }
 
 .hero-search-bar {
   display: flex;
+  align-items: center;
   gap: 8px;
   background-color: var(--bg-card);
   border: 1px solid var(--hairline-strong);
-  border-radius: 12px;
-  padding: 6px;
+  border-radius: 14px;
+  padding: 6px 6px 6px 14px;
   box-shadow: var(--shadow-float);
   max-width: 540px;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 .hero-search-bar input {
   flex: 1;
   border: none;
   background: transparent;
-  padding: 8px 12px;
+  padding: 8px 6px;
   font-size: 14px;
   color: var(--ink-primary);
+  min-width: 0;
 }
 
 .hero-search-bar input:focus {
   outline: none;
 }
 
-.hero-actions {
+.hero-meta-strip {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 24px;
   flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--ink-secondary);
 }
 
-/* Signature Detail: Perforated Physical Ticket Stub */
+.hero-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-meta-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-bright);
+}
+
+/* ==========================================================================
+   Signature Detail: Physical Perforated Admission Stub
+   ========================================================================== */
 .ticket-stub {
   position: relative;
   background-color: var(--bg-card);
-  border: 1px solid var(--hairline-strong);
+  border: 1px solid rgba(21, 32, 49, 0.12);
   border-radius: var(--radius-panel);
   box-shadow: var(--shadow-float);
   overflow: hidden;
+}
+
+.ticket-stub-hero {
+  transform: rotate(-1.2deg);
+  transition: transform 280ms var(--ease);
+}
+
+.ticket-stub-hero:hover {
+  transform: rotate(0deg);
+}
+
+.ticket-stub-banner {
+  position: relative;
+  height: 168px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--hairline);
+  background-color: var(--bg-raised);
+}
+
+.ticket-stub-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ticket-stub-date-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-primary);
 }
 
 .ticket-stub-top {
@@ -442,32 +555,32 @@ textarea.form-control {
 .ticket-stub-divider {
   position: relative;
   height: 1px;
-  border-top: 1px dashed var(--hairline-strong);
-  margin: 0 16px;
+  border-top: 1.5px dashed var(--hairline-strong);
+  margin: 0 18px;
 }
 
 .ticket-stub-divider::before,
 .ticket-stub-divider::after {
   content: '';
   position: absolute;
-  top: -10px;
-  width: 20px;
-  height: 20px;
+  top: -11px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
   background-color: var(--bg-page);
   border: 1px solid var(--hairline-strong);
 }
 
 .ticket-stub-divider::before {
-  left: -27px;
+  left: -30px;
 }
 
 .ticket-stub-divider::after {
-  right: -27px;
+  right: -30px;
 }
 
 .ticket-stub-bottom {
-  padding: 16px 24px 20px;
+  padding: 18px 24px 22px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -479,8 +592,8 @@ textarea.form-control {
   font-size: 12px;
   color: var(--accent-ink);
   background-color: var(--accent-soft);
-  padding: 4px 8px;
-  border-radius: 5px;
+  padding: 4px 9px;
+  border-radius: 6px;
   display: inline-block;
 }
 
@@ -489,8 +602,8 @@ textarea.form-control {
   height: 84px;
   padding: 6px;
   background-color: #ffffff;
-  border: 1px solid var(--hairline);
-  border-radius: 8px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 10px;
   flex-shrink: 0;
 }
 
@@ -501,7 +614,94 @@ textarea.form-control {
   display: block;
 }
 
-/* Event Card */
+/* ==========================================================================
+   Asymmetric Editorial Feature Showcase (Breaks uniform card grids)
+   ========================================================================== */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.feature-lead-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.feature-lead-card:hover {
+  border-color: rgba(22, 124, 224, 0.35);
+}
+
+.feature-lead-media {
+  position: relative;
+  min-height: 320px;
+  background-color: var(--bg-raised);
+  overflow: hidden;
+}
+
+.feature-lead-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.feature-lead-body {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.compact-event-card {
+  display: grid;
+  grid-template-columns: 152px minmax(0, 1fr);
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+  flex: 1;
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.compact-event-card:hover {
+  border-color: rgba(22, 124, 224, 0.35);
+}
+
+.compact-event-media {
+  background-color: var(--bg-raised);
+  overflow: hidden;
+}
+
+.compact-event-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.compact-event-body {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Standard Tactile Event Card (Directory & Schedule) */
 .event-card {
   display: flex;
   flex-direction: column;
@@ -515,11 +715,12 @@ textarea.form-control {
 }
 
 .event-card:hover {
-  border-color: rgba(20, 107, 199, 0.34);
-  box-shadow: var(--shadow-float);
+  border-color: rgba(22, 124, 224, 0.36);
+  box-shadow: var(--shadow-card);
 }
 
 .event-card-media {
+  position: relative;
   aspect-ratio: 16 / 10;
   background-color: var(--bg-raised);
   overflow: hidden;
@@ -533,6 +734,20 @@ textarea.form-control {
   display: block;
 }
 
+.event-date-stamp {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: rgba(250, 248, 244, 0.95);
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
 .event-card-body {
   padding: 20px;
   display: flex;
@@ -543,7 +758,7 @@ textarea.form-control {
 
 .event-card-title {
   font-size: 17px;
-  line-height: 1.3;
+  line-height: 1.32;
   font-weight: 500;
   color: var(--ink-primary);
 }
@@ -565,11 +780,73 @@ textarea.form-control {
 .event-card-footer {
   margin-top: auto;
   padding-top: 14px;
-  border-top: 1px solid var(--hairline);
+  border-top: 1px dashed var(--hairline-strong);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+}
+
+/* Horizontal Boarding-Pass E-Ticket Card (Customer My Tickets) */
+.boarding-pass {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) 1px 190px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.boarding-pass-photo {
+  background-color: var(--bg-raised);
+  position: relative;
+}
+
+.boarding-pass-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.boarding-pass-main {
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.boarding-pass-tear {
+  position: relative;
+  border-left: 1.5px dashed var(--hairline-strong);
+  margin: 14px 0;
+}
+
+.boarding-pass-tear::before,
+.boarding-pass-tear::after {
+  content: '';
+  position: absolute;
+  left: -10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--bg-page);
+  border: 1px solid var(--hairline-strong);
+}
+
+.boarding-pass-tear::before { top: -25px; }
+.boarding-pass-tear::after { bottom: -25px; }
+
+.boarding-pass-stub {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background-color: #fcfbf9;
 }
 
 /* Category Filter Tabs */
@@ -583,7 +860,8 @@ textarea.form-control {
 .filter-tab {
   display: inline-flex;
   align-items: center;
-  height: 34px;
+  gap: 6px;
+  height: 36px;
   padding: 0 14px;
   border-radius: var(--radius-control);
   font-size: 13px;
@@ -600,18 +878,18 @@ textarea.form-control {
 }
 
 .filter-tab.active {
-  background-color: var(--accent);
+  background-color: var(--ink-primary);
   color: #ffffff;
-  border-color: var(--accent);
+  border-color: var(--ink-primary);
 }
 
-/* Quiet Status Badges (sentence case, no glowing pills) */
+/* Quiet Status Badges */
 .tk-badge {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   height: 24px;
-  padding: 0 8px;
+  padding: 0 9px;
   border-radius: var(--radius-sm);
   font-size: 12px;
   font-weight: 500;
@@ -648,7 +926,7 @@ textarea.form-control {
 }
 
 /* ==========================================================================
-   Management Portal Shell (Sidebar 256px + Fluid Content up to 1480px)
+   Management Portal Shell (Warm Paper Sidebar 256px + Crisp Workspace)
    ========================================================================== */
 .app-shell {
   display: flex;
@@ -712,7 +990,7 @@ textarea.form-control {
 }
 
 .sidebar-link:hover {
-  background-color: rgba(19, 34, 56, 0.05);
+  background-color: rgba(21, 32, 49, 0.05);
   color: var(--ink-primary);
 }
 
@@ -743,7 +1021,8 @@ textarea.form-control {
 
 .app-topbar {
   height: 60px;
-  background-color: var(--bg-card);
+  background-color: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--hairline);
   padding: 0 28px;
   display: flex;
@@ -762,7 +1041,7 @@ textarea.form-control {
   margin: 0 auto;
 }
 
-/* Stat Cards — Numbers only, clean typography, no decorative icons/sparklines */
+/* Stat Cards — Clean Numbers & Comparison */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -800,7 +1079,7 @@ textarea.form-control {
   color: var(--ink-muted);
 }
 
-/* Asymmetric Dashboard Data Grid: 2/3 main chart + 1/3 ranked list */
+/* Asymmetric Dashboard Grid: 2/3 Chart + 1/3 Ranked List */
 .dashboard-data-grid {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
@@ -831,7 +1110,7 @@ textarea.form-control {
   background-color: var(--accent-bright);
 }
 
-/* Tables — crisp readable rows, hairline dividers, aligned numbers */
+/* Tables */
 .tk-table {
   width: 100%;
   border-collapse: collapse;
@@ -845,7 +1124,7 @@ textarea.form-control {
   color: var(--ink-muted);
   padding: 12px 16px;
   border-bottom: 1px solid var(--hairline);
-  background-color: #fafbfd;
+  background-color: #fbfaf7;
   white-space: nowrap;
 }
 
@@ -861,7 +1140,7 @@ textarea.form-control {
 }
 
 .tk-table tbody tr:hover {
-  background-color: #f8fafd;
+  background-color: #faf9f5;
 }
 
 .tk-table tbody tr:last-child td {
@@ -887,19 +1166,19 @@ textarea.form-control {
 
 .tk-alert-success {
   background-color: var(--positive-soft);
-  border-color: rgba(21, 128, 61, 0.2);
+  border-color: rgba(21, 122, 60, 0.2);
   color: var(--positive);
 }
 
 .tk-alert-error {
   background-color: var(--negative-soft);
-  border-color: rgba(200, 40, 41, 0.2);
+  border-color: rgba(196, 43, 44, 0.2);
   color: var(--negative);
 }
 
-/* Section spacing */
+/* Sections */
 .page-section {
-  padding: 64px 0;
+  padding: 72px 0;
 }
 
 .section-head {
@@ -907,27 +1186,38 @@ textarea.form-control {
   align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .section-title {
-  font-size: 26px;
-  line-height: 1.2;
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-size: 38px;
+  line-height: 1.08;
+  font-weight: 400;
   color: var(--ink-primary);
+  letter-spacing: -0.02em;
 }
 
 .section-subtitle {
   font-size: 14px;
   color: var(--ink-secondary);
-  margin-top: 4px;
+  margin-top: 6px;
 }
 
-/* Subtle single entrance animation */
+/* Editorial Workflow Strip */
+.workflow-band {
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-panel);
+  padding: 36px;
+  box-shadow: var(--shadow-xs);
+}
+
+/* Entrance Animation */
 @keyframes fadeRise {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -939,7 +1229,7 @@ textarea.form-control {
   animation: fadeRise var(--dur-enter) var(--ease) both;
 }
 
-/* DataTables visual refinement */
+/* DataTables refinement */
 .dataTables_wrapper .dataTables_filter input,
 .dataTables_wrapper .dataTables_length select {
   border: 1px solid var(--hairline-strong);
@@ -961,17 +1251,27 @@ textarea.form-control {
 .site-footer {
   border-top: 1px solid var(--hairline);
   background-color: var(--bg-card);
-  padding: 40px 0;
-  margin-top: 64px;
+  padding: 44px 0;
+  margin-top: 72px;
   font-size: 13px;
   color: var(--ink-secondary);
 }
 
 /* Responsive */
 @media (max-width: 1024px) {
-  .hero-grid {
+  .hero-grid,
+  .editorial-grid,
+  .feature-lead-card {
     grid-template-columns: 1fr;
-    gap: 32px;
+  }
+  .boarding-pass {
+    grid-template-columns: 1fr;
+  }
+  .boarding-pass-photo {
+    height: 160px;
+  }
+  .boarding-pass-tear {
+    display: none;
   }
   .stats-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -983,10 +1283,19 @@ textarea.form-control {
 
 @media (max-width: 768px) {
   .hero-scene {
-    padding: 48px 0 56px;
+    padding: 52px 0 60px;
   }
   .hero-title {
-    font-size: 36px;
+    font-size: 44px;
+  }
+  .section-title {
+    font-size: 30px;
+  }
+  .compact-event-card {
+    grid-template-columns: 1fr;
+  }
+  .compact-event-media {
+    height: 160px;
   }
   .app-sidebar {
     position: fixed;

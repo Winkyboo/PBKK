@@ -6,7 +6,7 @@
         <div class="row justify-content-center">
             <div class="col-md-6 col-lg-5">
                 <div class="tk-card enter-rise">
-                    <h1 style="font-size: 24px; margin-bottom: 6px;">Masuk ke akun Tiketin</h1>
+                    <h1 class="font-display" style="font-size: 36px; line-height: 1.1; margin-bottom: 8px;">Masuk ke akun Tiketin</h1>
                     <p style="font-size: 14px; color: var(--ink-secondary); margin-bottom: 24px;">
                         Gunakan email terdaftar untuk memesan tiket atau mengelola acara.
                     </p>

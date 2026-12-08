@@ -59,7 +59,7 @@ if (!function_exists('event_poster_url')) {
     function event_poster_url(?string $poster): string
     {
         if (!$poster) {
-            return base_url('assets/img/poster-seminar.svg');
+            return base_url('assets/img/events/summit.jpg');
         }
         if (str_starts_with($poster, 'http://') || str_starts_with($poster, 'https://')) {
             return $poster;

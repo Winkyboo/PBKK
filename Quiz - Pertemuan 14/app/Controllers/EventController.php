@@ -116,7 +116,7 @@ class EventController extends BaseController
         $eventName = trim((string) $this->request->getPost('event_name'));
         $slug      = url_title($eventName, '-', true) . '-' . substr(bin2hex(random_bytes(3)), 0, 5);
 
-        $posterPath = $this->handlePosterUpload() ?? 'assets/img/poster-seminar.svg';
+        $posterPath = $this->handlePosterUpload() ?? 'assets/img/events/summit.jpg';
 
         $model = new EventModel();
         $model->insert([

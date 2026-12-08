@@ -27,9 +27,12 @@ class ValidationController extends BaseController
 
     public function scan()
     {
-        $tokenOrCode = trim((string) ($this->request->getPost('qr_token') ?? $this->request->getJSON(true)['qr_token'] ?? ''));
-        $eventIdRaw  = $this->request->getPost('event_id') ?? ($this->request->getJSON(true)['event_id'] ?? null);
-        $eventId     = $eventIdRaw ? (int) $eventIdRaw : null;
+        $isJson = str_contains($this->request->getHeaderLine('Content-Type'), 'application/json');
+        $json   = $isJson ? ($this->request->getJSON(true) ?? []) : [];
+
+        $tokenOrCode = trim((string) ($this->request->getPost('qr_token') ?? ($json['qr_token'] ?? '')));
+        $eventIdRaw  = $this->request->getPost('event_id') ?? ($json['event_id'] ?? null);
+        $eventId     = ($eventIdRaw !== null && $eventIdRaw !== '') ? (int) $eventIdRaw : null;
 
         $result = (new TicketService())->validateAndCheckIn(
             $tokenOrCode,

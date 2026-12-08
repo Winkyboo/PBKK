@@ -1,11 +1,11 @@
 <?= $this->extend('layouts/public') ?>
 <?= $this->section('content') ?>
 
-<section class="page-section" style="padding-top: 40px;">
-    <div class="container-shell">
+<section class="page-section" style="padding-top: 44px;">
+    <div class="container-shell enter-rise">
         <div class="section-head flex-wrap">
             <div>
-                <h1 class="section-title" style="font-size: 32px;">Daftar acara</h1>
+                <h1 class="section-title" style="font-size: 44px;">Daftar acara</h1>
                 <p class="section-subtitle">Menampilkan <?= count($events) ?> acara aktif yang tersedia untuk pemesanan</p>
             </div>
 
@@ -14,12 +14,12 @@
                     <input type="hidden" name="category" value="<?= (int) $activeCategory ?>">
                 <?php endif; ?>
                 <input type="text" name="q" value="<?= esc($search) ?>" class="form-control" style="width: 240px;" placeholder="Cari acara atau lokasi">
-                <select name="sort" class="form-select" style="width: 170px;" onchange="this.form.submit()">
+                <select name="sort" class="form-select" style="width: 176px;" onchange="this.form.submit()">
                     <option value="soonest" <?= $activeSort === 'soonest' ? 'selected' : '' ?>>Jadwal terdekat</option>
                     <option value="popular" <?= $activeSort === 'popular' ? 'selected' : '' ?>>Paling diminati</option>
                     <option value="newest" <?= $activeSort === 'newest' ? 'selected' : '' ?>>Terbaru ditambahkan</option>
                 </select>
-                <button type="submit" class="btn-tk btn-tk-primary" style="height: 40px;">Cari</button>
+                <button type="submit" class="btn-tk btn-tk-primary" style="height: 42px;">Cari</button>
             </form>
         </div>
 
@@ -37,7 +37,7 @@
 
         <?php if (empty($events)): ?>
             <div class="tk-card text-center py-5">
-                <h2 style="font-size: 18px; margin-bottom: 8px;">Acara tidak ditemukan</h2>
+                <h2 class="font-display" style="font-size: 28px; margin-bottom: 8px;">Acara tidak ditemukan</h2>
                 <p style="font-size: 14px; color: var(--ink-secondary); margin-bottom: 20px;">Coba ubah kata kunci pencarian atau pilih kategori lain.</p>
                 <a href="<?= base_url('events') ?>" class="btn-tk btn-tk-secondary">Tampilkan semua acara</a>
             </div>
@@ -47,7 +47,8 @@
                     <div class="col-md-6 col-lg-4">
                         <article class="event-card">
                             <a href="<?= base_url('events/' . $ev['slug']) ?>" class="event-card-media">
-                                <img src="<?= esc(event_poster_url($ev['poster'])) ?>" alt="Poster <?= esc($ev['event_name']) ?>">
+                                <img src="<?= esc(event_poster_url($ev['poster'])) ?>" alt="<?= esc($ev['event_name']) ?>">
+                                <span class="event-date-stamp"><?= esc(format_date_id($ev['event_date'])) ?></span>
                             </a>
                             <div class="event-card-body">
                                 <div class="d-flex align-items-center justify-content-between gap-2">
@@ -61,8 +62,8 @@
                                 </h2>
                                 <div class="event-card-meta">
                                     <div class="event-card-meta-row">
-                                        <span class="icon-box"><i class="bi bi-calendar3"></i></span>
-                                        <span class="tabular"><?= esc(format_date_id($ev['event_date'])) ?>, <?= esc(substr($ev['start_time'], 0, 5)) ?> WIB</span>
+                                        <span class="icon-box"><i class="bi bi-clock"></i></span>
+                                        <span class="tabular"><?= esc(substr($ev['start_time'], 0, 5)) ?> - <?= esc(substr($ev['end_time'], 0, 5)) ?> WIB</span>
                                     </div>
                                     <div class="event-card-meta-row">
                                         <span class="icon-box"><i class="bi bi-geo-alt"></i></span>
@@ -71,7 +72,7 @@
                                 </div>
                                 <div class="event-card-footer">
                                     <div>
-                                        <div style="font-size: 12px; color: var(--ink-muted);">Mulai dari</div>
+                                        <div style="font-size: 11px; color: var(--ink-muted);">Mulai dari</div>
                                         <div class="mono" style="font-size: 16px; font-weight: 500;"><?= esc(format_rupiah($ev['min_price'])) ?></div>
                                     </div>
                                     <a href="<?= base_url('events/' . $ev['slug']) ?>" class="btn-tk btn-tk-primary btn-tk-sm">Pilih tiket</a>
