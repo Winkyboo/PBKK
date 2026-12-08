@@ -47,18 +47,42 @@ class ReportService
         )->getRowArray();
 
         // 7-day sales trend for main Chart.js line chart
-        $sixDaysAgo = date('Y-m-d', strtotime('-6 days'));
+        // Anchor to today, or fall back to latest paid booking date if last 7 calendar days have no paid sales
         $dayExpr    = $isSqlSrv ? 'CAST(b.booking_date AS DATE)' : 'DATE(b.booking_date)';
-        $trendRows  = $db->query(
+        $anchorDate = date('Y-m-d');
+        $recentPaid = (float) $db->query(
+            "SELECT COALESCE(SUM(CASE WHEN b.status = 'Paid' THEN b.total_amount ELSE 0 END), 0) AS rev
+             FROM bookings b
+             JOIN events e ON e.id = b.event_id
+             WHERE {$dayExpr} >= ?{$orgWhere}",
+            [date('Y-m-d', strtotime('-6 days'))]
+        )->getRowArray()['rev'];
+
+        if ($recentPaid <= 0) {
+            $maxRow = $db->query(
+                "SELECT MAX({$dayExpr}) AS max_day
+                 FROM bookings b
+                 JOIN events e ON e.id = b.event_id
+                 WHERE b.status = 'Paid'{$orgWhere}"
+            )->getRowArray();
+            if (!empty($maxRow['max_day'])) {
+                $anchorDate = is_object($maxRow['max_day']) && method_exists($maxRow['max_day'], 'format')
+                    ? $maxRow['max_day']->format('Y-m-d')
+                    : substr((string) $maxRow['max_day'], 0, 10);
+            }
+        }
+
+        $startDate = date('Y-m-d', strtotime($anchorDate . ' -6 days'));
+        $trendRows = $db->query(
             "SELECT {$dayExpr} AS day_key,
                     COALESCE(SUM(CASE WHEN b.status = 'Paid' THEN b.total_amount ELSE 0 END), 0) AS revenue,
                     COUNT(b.id) AS bookings_count
              FROM bookings b
              JOIN events e ON e.id = b.event_id
-             WHERE {$dayExpr} >= ?{$orgWhere}
+             WHERE {$dayExpr} >= ? AND {$dayExpr} <= ?{$orgWhere}
              GROUP BY {$dayExpr}
              ORDER BY day_key ASC",
-            [$sixDaysAgo]
+            [$startDate, $anchorDate]
         )->getResultArray();
 
         $trendMap = [];
@@ -76,7 +100,7 @@ class ReportService
         $chartRevenues = [];
         $chartBookings = [];
         for ($d = 6; $d >= 0; $d--) {
-            $dayKey          = date('Y-m-d', strtotime("-{$d} days"));
+            $dayKey          = date('Y-m-d', strtotime($anchorDate . " -{$d} days"));
             $chartLabels[]   = date('d M', strtotime($dayKey));
             $chartRevenues[] = $trendMap[$dayKey]['revenue'] ?? 0;
             $chartBookings[] = $trendMap[$dayKey]['bookings'] ?? 0;

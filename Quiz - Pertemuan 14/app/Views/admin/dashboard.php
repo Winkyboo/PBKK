@@ -162,11 +162,12 @@
                 },
                 y: {
                     beginAtZero: true,
-                    grid: { color: 'rgba(19, 34, 56, 0.06)' },
+                    suggestedMax: 100000,
+                    grid: { color: 'rgba(21, 32, 49, 0.06)' },
                     ticks: {
                         color: '#66778f',
                         font: { family: 'JetBrains Mono', size: 11 },
-                        callback: (v) => 'Rp' + (v >= 1000 ? (v / 1000) + 'k' : v)
+                        callback: (v) => 'Rp' + (v >= 1000 ? Math.round(v / 1000) + 'k' : Math.round(v))
                     }
                 }
             }

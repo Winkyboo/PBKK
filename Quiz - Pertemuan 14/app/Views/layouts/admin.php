@@ -124,7 +124,7 @@
                 </div>
             </header>
 
-            <main class="app-content enter-rise">
+            <main class="app-content">
                 <?php if ($msg = session()->getFlashdata('success')): ?>
                     <div class="tk-alert tk-alert-success">
                         <i class="bi bi-check-circle"></i>
