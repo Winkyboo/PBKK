@@ -2,11 +2,11 @@
 
 ### Identitas Kelompok
 
-| No. | Nama Anggota | NRP |
-| :---: | --- | :---: |
-| 1 | **Rennard Filbert Tanjaya** | `5025241122` |
-| 2 | **Willy Marcelius** | `5025241096` |
-| 3 | **Nathanael Oliver Amadhika Yuswana** | `5025241109` |
+| No. | Nama Anggota | NRP | Kelas |
+| :---: | --- | :---: | :---: |
+| 1 | **Willy Marcelius** | `5025241096` | PBKK D |
+| 2 | **Rennard Filbert Tanjaya** | `5025241122` | PBKK D |
+| 3 | **Nathanael Oliver Amadhika Yuswana** | `5025241109` | PBKK D |
 
 | Informasi Proyek | Keterangan |
 | --- | --- |
