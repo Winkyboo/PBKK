@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" width="420" height="560">
+  <rect width="420" height="560" rx="18" fill="#F4F4F5"/>
+  <rect x="24" y="24" width="372" height="512" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <rect x="24" y="24" width="372" height="92" rx="14" fill="#0F172A"/>
+  <text x="210" y="66" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">BUKTI TRANSFER BERHASIL</text>
+  <text x="210" y="92" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#CBD5E1">Virtual Account Bank Mandiri · FolkShop</text>
+  <circle cx="210" cy="168" r="28" fill="#0D9488"/>
+  <path d="M196 168 L206 178 L226 156" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="210" y="226" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#18181B">Rp 196.150</text>
+  <line x1="56" y1="256" x2="364" y2="256" stroke="#E4E4E7" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="56" y="294" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#52525B">Kode Pesanan</text>
+  <text x="364" y="294" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">FS-20261213-G707</text>
+  <text x="56" y="330" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#52525B">Pengirim</text>
+  <text x="364" y="330" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">Adriel Mahira Dharma</text>
+  <text x="56" y="366" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#52525B">Tujuan</text>
+  <text x="364" y="366" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">PT FolkShop Nusantara</text>
+  <text x="56" y="402" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#52525B">No. Referensi</text>
+  <text x="364" y="402" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181B">TRF-20261213-884920</text>
+  <rect x="56" y="444" width="308" height="54" rx="10" fill="#F4F4F5"/>
+  <text x="210" y="476" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" fill="#52525B">Contoh Bukti Pembayaran Demo FolkShop</text>
+</svg>
