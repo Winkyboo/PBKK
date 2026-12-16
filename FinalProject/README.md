@@ -15,6 +15,8 @@
 | **Proyek** | Final Project / Evaluasi Akhir Semester (EAS) — **FolkShop (TOKOKU)** Multi-Seller E-Commerce Web Application |
 | **Framework & Stack** | Laravel 12 (PHP 8.2–8.5, MySQL / MariaDB, Blade Templates, Bootstrap 5.3, Bootstrap Icons 1.11, Chart.js 4.4, Vanilla ES6+) |
 
+**Link Video Demo**: `https://youtu.be/zi7lZ-znGsU`
+
 ---
 
 ## Ringkasan Proyek
